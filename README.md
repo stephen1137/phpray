@@ -1,5 +1,7 @@
 <h1>PHPRay</h1>
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-stephen1137-phpray-1ad6f7ab/badge.svg)](https://www.tensorblock.co/mcp/servers/github-stephen1137-phpray-1ad6f7ab)
+
 **Every PHP request, recorded. Find out which plugin, which query, and since when.**
 
 PHPRay is always-on request tracing for PHP. It records wall time, CPU, memory, SQL,
